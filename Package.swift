@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HyperAPay",
-            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.1/HyperAPay.zip",
-            checksum: "3329a51e9d7cc61e3797cfdde77c6adc2f2275e594b201bab62ef4b2d084d4cc"
+            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.2/HyperAPay.zip",
+            checksum: "815467479de8a10a337bbc4913f795a0cd3c517792582f6bae18e640dc6fef4c"
         ),
         .binaryTarget(
             name: "AmazonPayHardenediOSSDK",
