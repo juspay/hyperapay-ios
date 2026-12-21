@@ -21,8 +21,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HyperAPay",
-            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.2/HyperAPay.zip",
-            checksum: "815467479de8a10a337bbc4913f795a0cd3c517792582f6bae18e640dc6fef4c"
+            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.3/HyperAPay.zip",
+            checksum: "fd39c197da505062b623320f7e6f683d7e616bef7e0778d6b272286085959ec0"
         ),
         // Binary targets cannot declare dependencies, so this thin source
         // target links HyperAPay together with the Amazon Pay package.
